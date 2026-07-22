@@ -7,6 +7,8 @@ More results you can find in the folders Results Dynamic and Results Static.
 ## Static Model
 In this section you can see the pipeline and some results of static shaders, for more results enter to the Results Static folder.
 
+![stat_arch](./PipelineStatic.png)
+
 ### Results
 ![ex1-s](./Results%20Statics/shader_3_28003_compare.png)
 ![ex2-s](./Results%20Statics/shader_3_27122_compare.png)
@@ -16,6 +18,8 @@ In this section you can see the pipeline and some results of static shaders, for
 
 ## Dynamic Model
 In this section you can see the pipeline and some results of dynamic shaders, for more results enter to the Results Dynamic folder. (Left is GT frames and right is the prediction). 
+
+![dyn_arch](./PipelineDynamic.png)
 
 ### Results
 ![ex1-d](./Results%20Dynamic/shader_3_27912_compare.gif)
