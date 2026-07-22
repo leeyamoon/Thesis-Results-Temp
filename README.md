@@ -21,5 +21,5 @@ In this section you can see the pipeline and some results of dynamic shaders, fo
 ![ex1-d](./Results%20Dynamic/shader_3_27912_compare.gif)
 ![ex2-d](./Results%20Dynamic/shader_3_27201_compare.gif)
 ![ex3-d](./Results%20Dynamic/shader_2_28741_compare.gif)
-![ex4-d](.Results%20Dynamic/shader_2_27150_compare.gif)
+![ex4-d](./Results%20Dynamic/shader_2_27150_compare.gif)
 
