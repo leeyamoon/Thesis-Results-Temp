@@ -10,7 +10,6 @@ In this section you can see the pipeline and some results of static shaders, for
 ### Results
 ![ex1-s](./Results%20Statics/shader_3_28003_compare.png)
 ![ex2-s](./Results%20Statics/shader_3_27122_compare.png)
-
 ![ex3-s](./Results%20Statics/shader_2_29069_compare.png)
 ![ex4-s](./Results%20Statics/shader_2_27383_compare.png)
 
@@ -21,7 +20,6 @@ In this section you can see the pipeline and some results of dynamic shaders, fo
 ### Results
 ![ex1-d](./Results%20Dynamic/shader_3_27912_compare.gif)
 ![ex2-d](./Results%20Dynamic/shader_3_27201_compare.gif)
-
 ![ex3-d](./Results%20Dynamic/shader_2_28741_compare.gif)
 ![ex4-d](.Results%20Dynamic/shader_2_27150_compare.gif)
 
